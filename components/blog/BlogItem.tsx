@@ -1,21 +1,21 @@
-import { BlogPost } from "@/types/blog"
+import type { BlogPost } from "@/types/blog";
 
-interface BlogItemProps{
+interface BlogItemProps {
     readonly post: BlogPost;
 }
 
 function formatDate(date: string) {
-    if (!date){
-        return ""
+    if (!date) {
+        return "";
     }
 
     const parsedDate = new Date(date);
 
-    if (Number.isNaN(parsedDate.getTime())){
+    if (Number.isNaN(parsedDate.getTime())) {
         return "";
     }
 
-    return new Intl.DateTimeFormat("en-us", {
+    return new Intl.DateTimeFormat("en-US", {
         month: "short",
         day: "numeric",
         year: "numeric",
@@ -25,16 +25,22 @@ function formatDate(date: string) {
 export function BlogItem({ post }: BlogItemProps) {
     return (
         <li>
-            <a href={post.link}
+            <a
+                href={post.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="grup grid gap-2 py-3 transition-colors sm:grid-cols-[120px_minmax(0,1fr)] sm:gap-6"
+                className="group grid gap-2 py-3 transition-colors sm:grid-cols-[120px_minmax(0,1fr)] sm:gap-6"
             >
-                <time dateTime={post.link} className="text-sm text-zinc-500">
+                <time
+                    dateTime={post.pubDate}
+                    className="text-sm text-zinc-500"
+                >
                     {formatDate(post.pubDate)}
                 </time>
-                <span className="min-w-0 text-zinc-300 transition-colors group-hover:text-white sm:text-base">{post.title}</span>
+                <span className="min-w-0 text-zinc-300 transition-colors group-hover:text-white sm:text-base">
+                    {post.title}
+                </span>
             </a>
         </li>
-    )
+    );
 }

@@ -5,7 +5,7 @@ interface MediumFeedItem{
     readonly title?: string;
     readonly link?: string;
     readonly pubDate?: string;
-    readonly isDate?: string;
+    readonly isoDate?: string;
     readonly contentSnippet?: string;
     readonly content?: string;
 }
@@ -47,7 +47,7 @@ export async function getMediumPosts(): Promise<readonly BlogPost[]> {
     .map((item)=> ({
         title: item.title,
         link: item.link,
-        pubDate: item.isDate ?? item.pubDate ?? "",
+        pubDate: item.isoDate ?? item.pubDate ?? "",
         description: item.contentSnippet ?? item.content ?? "",
     }));
 }
