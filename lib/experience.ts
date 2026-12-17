@@ -1,23 +1,43 @@
 export interface Experience {
     readonly period: string;
     readonly title: string;
+    readonly company?: string;
     readonly description: string;
 }
 
 export const EXPERIENCE: readonly Experience[] = [
     {
-        period : "2024 - Present",
+        period: "2022 - Present",
+        title: "Full-Stack JavaScript Developer",
+        company: "Code Play, Uganda",
+        description:
+            "Build the CodePlay learning management system used by university researchers: authentication, resource search, bookmarks, recommendations, and a Node.js/Express middleware API documented with Swagger.",
+    },
+    {
+        period: "2021 - 2022",
         title: "Software Engineer",
-        description:"Building modern web applications, APIs, and software systmes with a focus on scalable architecture and cloud technologies."
+        company: "Code Play, Uganda",
+        description:
+            "Built a web app that lets users monitor their investment plans with React, Redux, and reusable components. Worked with product design and UI/UX teams.",
     },
     {
-        period:"2020 - 2024",
-        title:"Frontend Developer",
-        description:"Developed responsive web applications and user interfaces using React, Typescript and modern frontend technologies"
+        period: "2020 - 2021",
+        title: "React JS Software Developer",
+        company: "Freelance",
+        description:
+            "Built a full-stack web content monitoring app with React, TypeScript, and reusable components. Set up a CI/CD pipeline and documented REST APIs with OpenAPI.",
     },
     {
-        period:"2014 - 2020",
-        title:"Civil Engineer",
-        description:"Worked on a couple of high rise construction projects at heart of Kampala Uganda, collaborating with multidisciplinary teams and managing technical project requirements."
-    }
-]
+        period: "2014 - 2020",
+        title: "Civil Engineer / Manager",
+        company: "Guangdong Construction Co., Kampala",
+        description:
+            "Led high-rise construction projects in Kampala: site inspections, resource management, team oversight, and delivery on time and on budget.",
+    },
+];
+
+export const EDUCATION = {
+    school: "Kyambogo University",
+    degree: "Bachelor of Civil Engineering",
+    year: "2019",
+} as const;

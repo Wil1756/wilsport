@@ -1,10 +1,25 @@
-export interface AboutData{
-    readonly paragraphs: readonly string[]
+export interface AboutData {
+    readonly paragraphs: readonly string[];
+    readonly skills: readonly string[];
 }
 
 export const ABOUT: AboutData = {
     paragraphs: [
-        "I'm a software engineer from Uganda with a background in civil engineering.",
-        "I enjoy building practical software solutions, writing technical blogs and learning about cloud infrastructure and distributed systems."
-    ]
-}
+        "I am a full-stack software engineer with 5+ years of experience building web and mobile applications, APIs, and cloud systems.",
+        "I started in civil engineering, leading high-rise construction projects in Kampala. That work shaped how I build software: plan the system, ship in steps, and hold to quality.",
+    ],
+    skills: [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Python",
+        "AWS",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "React Native",
+        "CI/CD",
+    ],
+};
