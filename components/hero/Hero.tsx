@@ -1,10 +1,7 @@
-import { ArrowDown, ArrowUpRight, Download, Mail } from "lucide-react";
+import { ArrowDown } from "lucide-react";
 import Image from "next/image";
 
 export function Hero() {
-    const cvUrl =
-        "https://talents2germany.de/wp-content/uploads/2025/06/25-williamopio-CV.pdf";
-
     return (
         <section
             id="home"
@@ -38,22 +35,6 @@ export function Hero() {
                             >
                                 View Projects
                                 <ArrowDown size={16} />
-                            </a>
-                            <a
-                                href={cvUrl}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex h-10 items-center justify-center gap-2 rounded-md border border-zinc-700 bg-zinc-900 px-4 text-sm font-medium text-zinc-200"
-                            >
-                                Download CV
-                                <Download size={16} />
-                            </a>
-                            <a
-                                href="mailto:johnwilliams1756@gmail.com"
-                                className="inline-flex h-10 items-center justify-center gap-2 rounded-md border border-zinc-700 bg-zinc-900 px-4 text-sm font-medium text-zinc-200"
-                            >
-                                Contact Me
-                                <Mail size={16} />
                             </a>
                         </div>
                     </div>
