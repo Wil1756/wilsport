@@ -58,6 +58,7 @@ export const PROJECTS: readonly Project[] = [
         ],
         image: "/images/enterprise-knowledge-assistant.png",
         githubUrl: "https://github.com/Wil1756/enterprise-knowledge-assistant",
+        liveUrl: "https://enterprise-knowledge-assistant-beryl.vercel.app/",
         aiFeatures: [
             "Retrieval-augmented answers grounded in 9 company documents",
             "BM25 ranking with synonym expansion, title boosts, and relevance scores",
@@ -78,6 +79,7 @@ export const PROJECTS: readonly Project[] = [
         technologies: ["React Native", "Expo", "JavaScript", "AI Recommender", "Mobile Web"],
         image: "/images/mobile-food-app.png",
         githubUrl: "https://github.com/Wil1756/mobile-food-app",
+        liveUrl: "https://mobile-food-app.vercel.app/",
         aiFeatures: [
             "Quick hero photo reel of dishes and people serving food, with fast reveal motion that never drags",
             "All districts picker: 'Explore all districts' opens every district grouped by region, with kitchen counts",
