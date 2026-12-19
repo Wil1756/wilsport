@@ -45,6 +45,6 @@ export const EXPERIENCE: readonly Experience[] = [
 
 export const EDUCATION = {
     school: "Kyambogo University",
-    degree: "B.Sc. Civil Engineering",
-    year: "2021",
+    degree: "B.Eng. Civil and Building Engineering",
+    year: "2020",
 } as const;

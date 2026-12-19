@@ -89,4 +89,22 @@ export const PROJECTS: readonly Project[] = [
             "Curated top-rated kitchens (4.6+) across 19 districts",
         ],
     },
+    {
+        title: "Conya",
+        slug: "conya",
+        description:
+            "AI assistant for civil and construction site teams: photo reports, checklists, RFI drafts, project hub.",
+        outcome:
+            "Turns site evidence into signed-off paperwork for supervisors.",
+        technologies: ["Next.js", "React", "TypeScript", "PDF.js"],
+        image: "/images/conya.png",
+        githubUrl: "https://github.com/Wil1756/conya",
+        liveUrl: "https://conya.vercel.app/",
+        aiFeatures: [
+            "Photo report: notes and photos into a clean daily log",
+            "Civil checklist with evidence and statuses",
+            "RFI and variation drafter from PDFs",
+            "Project hub for records and timeline",
+        ],
+    },
 ];
