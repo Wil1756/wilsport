@@ -31,7 +31,6 @@ export const PROJECTS: readonly Project[] = [
         githubUrl: "https://github.com/Wil1756/flex-living",
         liveUrl: "https://flex-living-fawn.vercel.app/",
         aiFeatures: [
-            "Space showcase: auto-playing photo reel of rooms and spaces with slow zoom and crossfade",
             "AI guest copilot: plain-language questions answered from reviews",
             "Local sentiment analysis (positive, neutral, negative)",
             "Risk alerts for weak infrastructure scores",
@@ -81,7 +80,6 @@ export const PROJECTS: readonly Project[] = [
         githubUrl: "https://github.com/Wil1756/mobile-food-app",
         liveUrl: "https://mobile-food-app.vercel.app/",
         aiFeatures: [
-            "Hero photo reel of dishes and people serving food",
             "All districts picker grouped by region with kitchen counts",
             "AI craving finder: type a craving, get matched dishes",
             "AI picks per region and district",
