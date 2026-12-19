@@ -1,8 +1,6 @@
 export interface AboutData {
     readonly paragraphs: readonly string[];
     readonly skills: readonly string[];
-    readonly aiSkills: readonly string[];
-    readonly learning: readonly string[];
 }
 
 export const ABOUT: AboutData = {
@@ -24,22 +22,5 @@ export const ABOUT: AboutData = {
         "Docker",
         "PostgreSQL",
         "MongoDB",
-    ],
-    aiSkills: [
-        "Retrieval-Augmented Generation (RAG)",
-        "BM25 and keyword retrieval",
-        "Prompt design and grounding",
-        "Citation and confidence scoring",
-        "Retrieval evaluation",
-        "Natural-language recommendation",
-        "Rule-based NLP and sentiment analysis",
-        "AI reply generation",
-        "Safe use of LLM APIs",
-    ],
-    learning: [
-        "Vector databases and semantic search",
-        "LLM evaluation and guardrails",
-        "Embeddings and hybrid retrieval",
-        "AI agents and tool calling",
     ],
 };
