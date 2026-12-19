@@ -80,6 +80,26 @@ export default async function ProjectDetailPage({
                         {project.technologies.join(" · ")}
                     </p>
                 </div>
+
+                <div className="mt-8">
+                    <h2 className="text-sm font-semibold text-zinc-200">
+                        AI features
+                    </h2>
+                    <ul className="mt-3 space-y-2">
+                        {project.aiFeatures.map((feature) => (
+                            <li
+                                key={feature}
+                                className="flex items-start gap-2 text-sm leading-6 text-zinc-400"
+                            >
+                                <span
+                                    aria-hidden="true"
+                                    className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-indigo-400"
+                                />
+                                {feature}
+                            </li>
+                        ))}
+                    </ul>
+                </div>
             </div>
         </main>
     );
