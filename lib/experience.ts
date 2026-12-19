@@ -11,28 +11,28 @@ export const EXPERIENCE: readonly Experience[] = [
         title: "Full-Stack JavaScript Developer",
         company: "Code Play, Uganda",
         description:
-            "Build the CodePlay learning management system used by university researchers: authentication, resource search, bookmarks, recommendations, and a Node.js/Express middleware API documented with Swagger.",
+            "Built the CodePlay LMS for university researchers: auth, search, bookmarks, recommendations, and a documented Node/Express API.",
     },
     {
         period: "2021 - 2022",
         title: "Software Engineer",
         company: "Code Play, Uganda",
         description:
-            "Built a web app that lets users monitor their investment plans with React, Redux, and reusable components. Worked with product design and UI/UX teams.",
+            "Built an investment monitoring web app with React and Redux, alongside product and UI/UX teams.",
     },
     {
         period: "2020 - 2021",
         title: "React JS Software Developer",
         company: "Freelance",
         description:
-            "Built a full-stack web content monitoring app with React, TypeScript, and reusable components. Set up a CI/CD pipeline and documented REST APIs with OpenAPI.",
+            "Built a content monitoring app with React and TypeScript. Set up CI/CD and documented REST APIs with OpenAPI.",
     },
     {
         period: "2014 - 2020",
         title: "Civil Engineer / Manager",
         company: "Guangdong Construction Co., Kampala",
         description:
-            "Led high-rise construction projects in Kampala: site inspections, resource management, team oversight, and delivery on time and on budget.",
+            "Led high-rise construction in Kampala: inspections, resources, teams, on-time delivery."
     },
 ];
 

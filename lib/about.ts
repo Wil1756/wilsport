@@ -7,9 +7,9 @@ export interface AboutData {
 
 export const ABOUT: AboutData = {
     paragraphs: [
-        "I am a full-stack software engineer with 5+ years of experience building web and mobile applications, APIs, and cloud systems.",
-        "I started in civil engineering, leading high-rise construction projects in Kampala. That work shaped how I build software: plan the system, ship in steps, and hold to quality.",
-        "I am now applying AI to real products: retrieval-augmented search, natural-language recommendations, sentiment analysis, and AI-assisted drafting. Each portfolio project ships a working AI feature, not a slide.",
+        "Full-stack software engineer with 5+ years building web and mobile apps, APIs, and cloud systems.",
+        "Started in civil engineering, leading high-rise projects in Kampala. That shaped how I build software: plan, ship in steps, hold to quality.",
+        "I apply AI to real products: RAG search, NL recommendations, sentiment analysis, and AI drafting. Every project ships a working AI feature.",
     ],
     skills: [
         "React",
