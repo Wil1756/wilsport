@@ -7,37 +7,44 @@ export interface Experience {
 
 export const EXPERIENCE: readonly Experience[] = [
     {
-        period: "2022 - Present",
-        title: "Full-Stack JavaScript Developer",
-        company: "Code Play, Uganda",
+        period: "Feb 2022 - Present",
+        title: "Software Developer (Frontend & Mobile)",
+        company: "Tunga, Kampala",
         description:
-            "Built the CodePlay LMS for university researchers: auth, search, bookmarks, recommendations, and a documented Node/Express API.",
+            "Built 10+ React Native apps; led frontend for multi-platform mobile. Responsive UI with React, Vue, Tailwind. Scrum with Jira.",
     },
     {
-        period: "2021 - 2022",
+        period: "Nov 2024 - Oct 2025",
         title: "Software Engineer",
-        company: "Code Play, Uganda",
+        company: "Zimba Technologies, Kampala",
         description:
-            "Built an investment monitoring web app with React and Redux, alongside product and UI/UX teams.",
+            "Loan management app and web with Vue and Tailwind. Optimized dashboards (40% faster) with GraphQL, caching, WebSockets. KYC and biometric flows.",
     },
     {
-        period: "2020 - 2021",
-        title: "React JS Software Developer",
+        period: "Mar 2022 - Oct 2024",
+        title: "Full-Stack JavaScript Developer",
+        company: "CodePlay, Kampala",
+        description:
+            "E-learning platform for 1,000+ daily users with React, Next.js, Tailwind, TypeScript. REST APIs with Express and PostgreSQL. Jest tests in CI/CD.",
+    },
+    {
+        period: "Apr 2021 - Feb 2022",
+        title: "Frontend Developer",
+        company: "CodePlay, Kampala",
+        description:
+            "Investment monitoring app and patient portal. Responsive UIs with CSS Grid/Flexbox. AWS and Firebase deploys with CI/CD.",
+    },
+    {
+        period: "Nov 2020 - Apr 2021",
+        title: "React.js Developer",
         company: "Freelance",
         description:
-            "Built a content monitoring app with React and TypeScript. Set up CI/CD and documented REST APIs with OpenAPI.",
-    },
-    {
-        period: "2014 - 2020",
-        title: "Civil Engineer / Manager",
-        company: "Guangdong Construction Co., Kampala",
-        description:
-            "Led high-rise construction in Kampala: inspections, resources, teams, on-time delivery."
+            "Web content monitoring app with React, Next.js, TypeScript. Auth via REST APIs. Figma prototypes and DB integrations.",
     },
 ];
 
 export const EDUCATION = {
     school: "Kyambogo University",
-    degree: "Bachelor of Civil Engineering",
-    year: "2019",
+    degree: "B.Sc. Civil Engineering",
+    year: "2021",
 } as const;

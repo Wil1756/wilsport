@@ -15,9 +15,9 @@ export const PROJECTS: readonly Project[] = [
         title: "Flex Living",
         slug: "flex-living",
         description:
-            "Guest intelligence and review dashboard for top-rated short-stay properties across Uganda, with AI summaries, risk alerts, and review Q&A.",
+            "Guest intelligence dashboard for short-stay properties in Uganda.",
         outcome:
-            "Tracks sentiment and infrastructure readiness by district, and helps managers reply to guest issues faster.",
+            "Tracks sentiment and infrastructure by district; faster guest replies.",
         technologies: [
             "React",
             "TypeScript",
@@ -43,9 +43,9 @@ export const PROJECTS: readonly Project[] = [
         title: "Enterprise Knowledge Assistant",
         slug: "enterprise-knowledge-assistant",
         description:
-            "Decision-ready RAG workspace: multi-document search, cited answers, action briefs, knowledge gaps, and an eval dashboard.",
+            "RAG workspace for company knowledge: search, cited answers, action briefs.",
         outcome:
-            "Cuts policy search time. Every answer cites its source, names the owner, and lists open questions.",
+            "Cuts policy search time with cited answers and open questions.",
         technologies: [
             "Next.js",
             "React",
@@ -73,9 +73,9 @@ export const PROJECTS: readonly Project[] = [
         title: "Njala",
         slug: "mobile-food-app",
         description:
-            "Njala (Luganda for 'Am hungry'): food discovery app for top-rated kitchens and dishes across Uganda.",
+            "Food discovery app for top-rated kitchens and dishes across Uganda.",
         outcome:
-            "Find what to eat in any district, explore all districts, and get dish picks from a craving.",
+            "Find food in any district; dish picks from a craving.",
         technologies: ["React Native", "Expo", "JavaScript", "AI Recommender", "Mobile Web"],
         image: "/images/mobile-food-app.png",
         githubUrl: "https://github.com/Wil1756/mobile-food-app",
