@@ -18,14 +18,12 @@ export function Hero() {
                         </p>
 
                         <p className="mt-6 max-w-2xl text-base leading-7 text-zinc-400">
-                            I build web and mobile applications, APIs, and cloud systems.
-                            I have shipped products for university researchers, investors,
-                            and content teams.
+                            I build web and mobile apps, APIs, and cloud systems for
+                            researchers, investors, and content teams.
                         </p>
                         <p className="mt-4 max-w-2xl text-base leading-7 text-zinc-400">
-                            React, Next.js, TypeScript, Node.js, Python, and AWS. Based in
-                            Kampala, Uganda. Open to remote roles in Europe and North
-                            America.
+                            React, Next.js, TypeScript, Node.js, Python, AWS. Kampala, Uganda.
+                            Open to remote roles in Europe and North America.
                         </p>
 
                         <div className="mt-7 flex flex-wrap items-center gap-3">
