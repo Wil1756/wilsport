@@ -58,6 +58,14 @@ export default async function ProjectDetailPage({
                             />
                             Coming soon
                         </span>
+                    ) : project.inProgress ? (
+                        <span className="inline-flex items-center gap-2 rounded-md border border-blue-400/30 bg-blue-400/10 px-4 py-2 font-medium text-blue-300">
+                            <span
+                                aria-hidden="true"
+                                className="h-2 w-2 rounded-full bg-blue-300"
+                            />
+                            In progress
+                        </span>
                     ) : (
                         <>
                             {project.liveUrl && (
