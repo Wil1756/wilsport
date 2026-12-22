@@ -18,7 +18,7 @@ export const EXPERIENCE: readonly Experience[] = [
         title: "Software Engineer",
         company: "Zimba Technologies, Kampala",
         description:
-            "Loan management app and web with Vue and Tailwind. Optimized dashboards (40% faster) with GraphQL, caching, WebSockets. KYC and biometric flows.",
+            "Loan management app and web with Vue, React, React Native, and Tailwind. Python backend. Optimized dashboards (40% faster) with GraphQL and caching. KYC and biometric flows."
     },
     {
         period: "Mar 2022 - Oct 2024",

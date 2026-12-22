@@ -10,7 +10,9 @@ interface ProjectItemProps {
 }
 
 export function ProjectItem({ project }: ProjectItemProps) {
-  const primaryHref = project.liveUrl ?? project.githubUrl;
+  const primaryHref = project.comingSoon
+    ? `/projects/${project.slug}`
+    : (project.liveUrl ?? project.githubUrl);
 
   return (
     <article className="group border-b border-zinc-800 py-4 first:pt-0">
@@ -46,33 +48,45 @@ export function ProjectItem({ project }: ProjectItemProps) {
           </p>
 
           <div className="mt-3 flex flex-wrap items-center gap-3 text-xs">
-            {project.liveUrl && (
-              <a
-                href={project.liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-zinc-400 transition-colors hover:text-white"
-              >
-                Live demo
-                <ArrowUpRight size={12} />
-              </a>
+            {project.comingSoon ? (
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-400/30 bg-amber-400/10 px-2.5 py-1 font-medium text-amber-300">
+                <span
+                  aria-hidden="true"
+                  className="h-1.5 w-1.5 rounded-full bg-amber-300"
+                />
+                Coming soon
+              </span>
+            ) : (
+              <>
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-zinc-400 transition-colors hover:text-white"
+                  >
+                    Live demo
+                    <ArrowUpRight size={12} />
+                  </a>
+                )}
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-zinc-400 transition-colors hover:text-white"
+                >
+                  <FaGithub size={12} />
+                  Source
+                </a>
+              </>
             )}
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-zinc-400 transition-colors hover:text-white"
-            >
-              <FaGithub size={12} />
-              Source
-            </a>
           </div>
         </div>
 
         <Link
           href={primaryHref}
-          target="_blank"
-          rel="noopener noreferrer"
+          target={project.comingSoon ? undefined : "_blank"}
+          rel={project.comingSoon ? undefined : "noopener noreferrer"}
           aria-label={`View ${project.title}`}
           className="text-zinc-400 transition-transform duration-200 group-hover:translate-x-1 group-hover:text-white"
         >
