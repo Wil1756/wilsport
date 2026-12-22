@@ -22,8 +22,8 @@ export default function ProjectsPage() {
                     Projects
                 </h1>
                 <p className="mt-2 max-w-2xl text-sm leading-6 text-zinc-400">
-                    A selection of things I have built. Each links to a live demo
-                    or the source code.
+                    A selection of things I have built. Each links to a live demo,
+                    source code, or is coming soon.
                 </p>
 
                 <div className="mt-8 space-y-8">
@@ -63,26 +63,38 @@ export default function ProjectsPage() {
                                     {project.technologies.join(" · ")}
                                 </p>
                                 <div className="mt-3 flex flex-wrap items-center gap-4 text-sm">
-                                    {project.liveUrl && (
-                                        <a
-                                            href={project.liveUrl}
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                            className="inline-flex items-center gap-1 text-zinc-300 transition-colors hover:text-white"
-                                        >
-                                            Live demo
-                                            <ArrowUpRight size={14} />
-                                        </a>
+                                    {project.comingSoon ? (
+                                        <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-xs font-medium text-amber-300">
+                                            <span
+                                                aria-hidden="true"
+                                                className="h-1.5 w-1.5 rounded-full bg-amber-300"
+                                            />
+                                            Coming soon
+                                        </span>
+                                    ) : (
+                                        <>
+                                            {project.liveUrl && (
+                                                <a
+                                                    href={project.liveUrl}
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    className="inline-flex items-center gap-1 text-zinc-300 transition-colors hover:text-white"
+                                                >
+                                                    Live demo
+                                                    <ArrowUpRight size={14} />
+                                                </a>
+                                            )}
+                                            <a
+                                                href={project.githubUrl}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="inline-flex items-center gap-1 text-zinc-300 transition-colors hover:text-white"
+                                            >
+                                                Source code
+                                                <ArrowUpRight size={14} />
+                                            </a>
+                                        </>
                                     )}
-                                    <a
-                                        href={project.githubUrl}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="inline-flex items-center gap-1 text-zinc-300 transition-colors hover:text-white"
-                                    >
-                                        Source code
-                                        <ArrowUpRight size={14} />
-                                    </a>
                                 </div>
                             </div>
                         </article>

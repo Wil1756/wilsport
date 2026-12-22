@@ -5,6 +5,7 @@ export interface Project {
     image: string;
     githubUrl: string;
     liveUrl?: string;
+    comingSoon?: boolean;
     slug: string;
     outcome: string;
     aiFeatures: readonly string[];
@@ -97,7 +98,7 @@ export const PROJECTS: readonly Project[] = [
         technologies: ["Next.js", "React", "TypeScript", "PDF.js"],
         image: "/images/conya.png",
         githubUrl: "https://github.com/Wil1756/conya",
-        liveUrl: "https://conya.vercel.app/",
+        comingSoon: true,
         aiFeatures: [
             "Photo report: notes and photos into a clean daily log",
             "Civil checklist with evidence and statuses",

@@ -50,26 +50,38 @@ export default async function ProjectDetailPage({
                 </div>
 
                 <div className="mt-6 flex flex-wrap items-center gap-4 text-sm">
-                    {project.liveUrl && (
-                        <a
-                            href={project.liveUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1 rounded-md bg-white px-4 py-2 font-medium text-black"
-                        >
-                            Live demo
-                            <ArrowUpRight size={14} />
-                        </a>
+                    {project.comingSoon ? (
+                        <span className="inline-flex items-center gap-2 rounded-md border border-amber-400/30 bg-amber-400/10 px-4 py-2 font-medium text-amber-300">
+                            <span
+                                aria-hidden="true"
+                                className="h-2 w-2 rounded-full bg-amber-300"
+                            />
+                            Coming soon
+                        </span>
+                    ) : (
+                        <>
+                            {project.liveUrl && (
+                                <a
+                                    href={project.liveUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-flex items-center gap-1 rounded-md bg-white px-4 py-2 font-medium text-black"
+                                >
+                                    Live demo
+                                    <ArrowUpRight size={14} />
+                                </a>
+                            )}
+                            <a
+                                href={project.githubUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1 rounded-md border border-zinc-700 bg-zinc-900 px-4 py-2 font-medium text-zinc-200"
+                            >
+                                Source code
+                                <ArrowUpRight size={14} />
+                            </a>
+                        </>
                     )}
-                    <a
-                        href={project.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 rounded-md border border-zinc-700 bg-zinc-900 px-4 py-2 font-medium text-zinc-200"
-                    >
-                        Source code
-                        <ArrowUpRight size={14} />
-                    </a>
                 </div>
 
                 <div className="mt-8">
