@@ -10,7 +10,8 @@ interface ProjectItemProps {
 }
 
 export function ProjectItem({ project }: ProjectItemProps) {
-  const primaryHref = project.comingSoon
+  const unreleased = project.comingSoon || project.inProgress;
+  const primaryHref = unreleased
     ? `/projects/${project.slug}`
     : (project.liveUrl ?? project.githubUrl);
 
@@ -56,6 +57,14 @@ export function ProjectItem({ project }: ProjectItemProps) {
                 />
                 Coming soon
               </span>
+            ) : project.inProgress ? (
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-blue-400/30 bg-blue-400/10 px-2.5 py-1 font-medium text-blue-300">
+                <span
+                  aria-hidden="true"
+                  className="h-1.5 w-1.5 rounded-full bg-blue-300"
+                />
+                In progress
+              </span>
             ) : (
               <>
                 {project.liveUrl && (
@@ -85,8 +94,8 @@ export function ProjectItem({ project }: ProjectItemProps) {
 
         <Link
           href={primaryHref}
-          target={project.comingSoon ? undefined : "_blank"}
-          rel={project.comingSoon ? undefined : "noopener noreferrer"}
+          target={unreleased ? undefined : "_blank"}
+          rel={unreleased ? undefined : "noopener noreferrer"}
           aria-label={`View ${project.title}`}
           className="text-zinc-400 transition-transform duration-200 group-hover:translate-x-1 group-hover:text-white"
         >

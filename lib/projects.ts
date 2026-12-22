@@ -6,6 +6,7 @@ export interface Project {
     githubUrl: string;
     liveUrl?: string;
     comingSoon?: boolean;
+    inProgress?: boolean;
     slug: string;
     outcome: string;
     aiFeatures: readonly string[];
@@ -31,6 +32,7 @@ export const PROJECTS: readonly Project[] = [
         image: "/images/flex-living.png",
         githubUrl: "https://github.com/Wil1756/flex-living",
         liveUrl: "https://flex-living-fawn.vercel.app/",
+        inProgress: true,
         aiFeatures: [
             "AI guest copilot: plain-language questions answered from reviews",
             "Local sentiment analysis (positive, neutral, negative)",

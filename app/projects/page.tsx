@@ -71,6 +71,14 @@ export default function ProjectsPage() {
                                             />
                                             Coming soon
                                         </span>
+                                    ) : project.inProgress ? (
+                                        <span className="inline-flex items-center gap-1.5 rounded-full border border-blue-400/30 bg-blue-400/10 px-3 py-1 text-xs font-medium text-blue-300">
+                                            <span
+                                                aria-hidden="true"
+                                                className="h-1.5 w-1.5 rounded-full bg-blue-300"
+                                            />
+                                            In progress
+                                        </span>
                                     ) : (
                                         <>
                                             {project.liveUrl && (
