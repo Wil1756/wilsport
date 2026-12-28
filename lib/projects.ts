@@ -47,7 +47,7 @@ export const PROJECTS: readonly Project[] = [
         description:
             "RAG workspace for company knowledge: search, cited answers, action briefs.",
         outcome:
-            "Cuts policy search time with cited answers and open questions.",
+            "Cuts policy search time with cited answers; 15-question eval checks accuracy and speed.",
         technologies: [
             "Next.js",
             "React",
