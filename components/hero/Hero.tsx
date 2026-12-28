@@ -22,6 +22,9 @@ export function Hero() {
                             researchers, investors, and content teams.
                         </p>
                         <p className="mt-4 max-w-2xl text-base leading-7 text-zinc-400">
+                            I also build AI features for search and recommendations.
+                        </p>
+                        <p className="mt-4 max-w-2xl text-base leading-7 text-zinc-400">
                             React, Next.js, TypeScript, Node.js, Python, AWS. Kampala, Uganda.
                             Open to remote roles in Europe and North America.
                         </p>

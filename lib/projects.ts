@@ -19,7 +19,7 @@ export const PROJECTS: readonly Project[] = [
         description:
             "Guest intelligence dashboard for short-stay properties in Uganda.",
         outcome:
-            "Tracks sentiment and infrastructure by district; faster guest replies.",
+            "Tracks sentiment and infrastructure by district; faster guest replies. 6-week trend across properties and regions.",
         technologies: [
             "React",
             "TypeScript",
@@ -47,7 +47,7 @@ export const PROJECTS: readonly Project[] = [
         description:
             "RAG workspace for company knowledge: search, cited answers, action briefs.",
         outcome:
-            "Cuts policy search time with cited answers and open questions.",
+            "Cuts policy search time with cited answers. 9 documents indexed; 15-question eval checks accuracy and speed.",
         technologies: [
             "Next.js",
             "React",
@@ -77,7 +77,7 @@ export const PROJECTS: readonly Project[] = [
         description:
             "Food discovery app for top-rated kitchens and dishes across Uganda.",
         outcome:
-            "Find food in any district; dish picks from a craving.",
+            "Find food in any district; dish picks from a craving. 19 districts, kitchens rated 4.6+.",
         technologies: ["React Native", "Expo", "JavaScript", "AI Recommender", "Mobile Web"],
         image: "/images/mobile-food-app.png",
         githubUrl: "https://github.com/Wil1756/mobile-food-app",
@@ -96,7 +96,7 @@ export const PROJECTS: readonly Project[] = [
         description:
             "AI assistant for civil and construction site teams: photo reports, checklists, RFI drafts, project hub.",
         outcome:
-            "Turns site evidence into signed-off paperwork for supervisors.",
+            "Turns site evidence into signed-off paperwork for supervisors. 4 modules: reports, checklists, RFI, project hub.",
         technologies: ["Next.js", "React", "TypeScript", "PDF.js"],
         image: "/images/conya.png",
         githubUrl: "https://github.com/Wil1756/conya",
