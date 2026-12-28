@@ -14,7 +14,7 @@ export interface Project {
 
 export const PROJECTS: readonly Project[] = [
     {
-        title: "Flex Living",
+        title: "Pearl Living",
         slug: "flex-living",
         description:
             "Guest intelligence dashboard for short-stay properties in Uganda.",
